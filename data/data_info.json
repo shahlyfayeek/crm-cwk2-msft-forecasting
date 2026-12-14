@@ -1,0 +1,7 @@
+{
+  "source": "Yahoo Finance via the yfinance Python library",
+  "ticker": "MSFT",
+  "call": "yfinance.Ticker(\"MSFT\").history(start=\"2021-01-01\", end=\"2026-01-01\", auto_adjust=False)",
+  "extraction_date": "2026-12-14",
+  "yfinance_version": "1.8.0"
+}
