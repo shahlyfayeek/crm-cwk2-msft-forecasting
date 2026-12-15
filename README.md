@@ -44,6 +44,3 @@ notebook reruns without contacting Yahoo Finance and gives the same results.
 - Date range: 4 January 2021 to 31 December 2025 (trading days only; the end date is exclusive)
 - Price field: adjusted close (`Adj Close`, renamed `Adj_Close`)
 - Extraction date: recorded in `data/data_info.json`
-
-## AI assistance declaration
-_To be completed by the student._
